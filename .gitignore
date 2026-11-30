@@ -48,3 +48,6 @@ submission.csv
 /all_agents/
 
 /docs/tasks/
+
+# Local credentials
+.secrets/
